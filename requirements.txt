@@ -2,7 +2,7 @@
 # `python app.py`. ffmpeg is a system dependency and is not installable here.
 # See the note in README.md about pip vs the per-project environment.yml.
 
-gradio==6.27.0                # pinned: the app uses Gradio 6 component APIs
+gradio==6.32.0                # pinned: the app uses Gradio 6 component APIs
 openai>=1.40                  # the gateway speaks the OpenAI API
 opencv-python-headless>=4.9   # headless: no libGL needed, and nothing here opens a window
 numpy>=1.26
